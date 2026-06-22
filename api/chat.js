@@ -2,6 +2,7 @@
 // Protections: API key hidden, rate limiting, token budget, domain lock, input validation
 
 const ALLOWED_ORIGINS = [
+  'https://blueribbonlandscaping.lovable.app',
   'https://blueribbonyc.lovable.app',
   'https://blueribbonyardcare.com',
   'http://localhost:3000',
